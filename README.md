@@ -2,7 +2,7 @@
   <img 
     src="https://github.com/user-attachments/assets/d76ce468-02b8-4558-8e4c-8eae49b9dadd" 
     alt="trip-invoice" 
-    width="360" 
+    width="224" 
   />
 </p>
 
