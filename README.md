@@ -1,6 +1,6 @@
 # 🎨 React Native Skia UI Recreation
 
-I came across a beautiful UI design on [X (Twitter)]([YOUR_LINK_HERE](https://x.com/OlabodeUIUX/status/1980223564944203848)) and wanted to challenge myself by recreating it using **React Native Skia**.
+I came across a beautiful UI design on [X (Twitter)](https://x.com/OlabodeUIUX/status/1980223564944203848) and wanted to challenge myself by recreating it using **React Native Skia**.
 
 This project is a visual experiment focused on performance, smooth animations, and precision graphics — all rendered using **@shopify/react-native-skia**.
 
@@ -10,7 +10,11 @@ This project is a visual experiment focused on performance, smooth animations, a
 
 Here’s the result:
 
-![XXqUbOmKEnPFhrzE](https://github.com/user-attachments/assets/4b7ab512-7da8-4c06-9a18-304b4e65d6c2)
+
+
+https://github.com/user-attachments/assets/a9ed1a35-6b30-4c7a-a0d9-6ce32d18c803
+
+
 
 ---
 
