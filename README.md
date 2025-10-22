@@ -1,7 +1,6 @@
-# 🎨 React Native Skia UI Recreation
-
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/d76ce468-02b8-4558-8e4c-8eae49b9dadd" alt="trip-invoice" width="400" />
+<p align="left">
+  <p>React Native Skia UI Recreation</p>
+  <img src="https://github.com/user-attachments/assets/d76ce468-02b8-4558-8e4c-8eae49b9dadd" alt="trip-invoice" width="360" />
 </p>
 
 I came across a beautiful UI design on [X (Twitter)](https://x.com/OlabodeUIUX/status/1980223564944203848) and wanted to challenge myself by recreating it using **React Native Skia**.
